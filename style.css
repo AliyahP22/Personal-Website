@@ -38,14 +38,17 @@ hr{
 /* STYLE NAV BAR */
 ul{
   list-style-type:none;
-  background-color:lavender;
+  background-color:#d9cafe;
   overflow:hidden;
   padding:1em;
 }
 li{
-  display:block;
+  display:inline;
 }
 li a{
   text-decoration:none;
   color:blue;
+  font-size:1.3em;
+  padding: 1em;
+  text-align:center;
 }
